@@ -1,0 +1,20 @@
+version: "3.9"
+
+services:
+  tf-gpu:
+    build: .
+    container_name: tf-gpu
+    restart: unless-stopped
+    volumes:
+      - /mnt/c/Users/serve/OneDrive/Desktop/Projects/cityscapes-project/cityscapes/cityscapes_project:/workspace
+    ports:
+      - "8888:8888"   # Jupyter
+      - "6006:6006"   # TensorBoard
+    runtime: nvidia
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+
+networks:
+  tfnet:
+    driver: bridge

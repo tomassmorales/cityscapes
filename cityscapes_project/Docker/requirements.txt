@@ -1,0 +1,20 @@
+# Deep Learning
+tensorflow==2.16.1
+keras
+
+# ML
+scikit-learn
+xgboost
+lightgbm
+
+# Ciencia de datos
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+
+# Jupyter
+jupyterlab
+notebook
+ipykernel
